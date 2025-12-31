@@ -1,0 +1,182 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color:rgb(47, 45, 45);
+    color: white;
+    padding: 20px;
+}
+.navlinks{
+    display: flex;
+    justify-content: space-around;
+    width: 40%;
+}
+#bloom{
+    font-family: cursive;
+}
+.learnmorebtn{
+    padding: 5px 20px;
+    background-color: orange;
+    border: none;
+    color: white;
+    border-radius: 5px;
+}
+.main{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: whitesmoke;
+    padding: 30px;
+}
+/* .para-box{
+    width: 40%;
+}
+.amoeba{
+    width: 40%;
+} */
+#amoebapic{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.cards{
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+    align-items: center;
+}
+/* .card1{
+    width: 25%;
+}
+.card2{
+    width: 25%;
+}
+.card3{
+    width: 25%;
+} */
+#date{
+    width: 30px;
+}
+.latest_posts_dates{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    /* width: 30%; */
+}
+#facebook{
+    width: 25px;
+}
+.fb_stay{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.x_stay{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+#x{
+    width: 30px;
+}
+.rss_stay{
+    display: flex;
+    align-items: center;
+    gap: 5px;  
+}
+#rss{
+    width: 25px;
+}
+.google_stay{
+   display: flex;
+    align-items: center;
+    gap: 5px;   
+}
+#g{
+    width: 25px;
+}
+.footer{
+    display: flex;
+    justify-content: space-evenly;
+    background-color:rgb(47, 45, 45);
+    color: white;
+    padding: 30px;
+}
+.latest_post{
+    width: 25%;
+}
+.About_page{
+    width: 25%;
+}
+.stayconnected{
+    width: 25%;
+}
+.latest_posts_dates{
+    margin-bottom: 10px;
+}
+
+@media screen and (max-width: 600px) {
+.navbar{
+    display: flex;
+    align-items: center;
+    background-color:rgb(47, 45, 45);
+    color: white;
+    padding: 20px;
+    flex-direction: column;
+    
+}
+.navlinks{
+    display: flex;
+    width: 40%;
+    flex-direction: column;
+    text-align: center;
+    margin: 5px;
+    gap: 10px;
+}
+.main{
+    display: flex;
+    flex-direction: column;
+    background-color: whitesmoke;
+    gap: 10px;
+}
+.cards{
+    display: flex;
+    /* justify-content: space-around; */
+    /* padding: 40px; */
+    /* align-items: center; */
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+}
+#amoebapic{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.footer{
+    display: flex;
+    /* justify-content: space-evenly; */
+    background-color:rgb(47, 45, 45);
+    color: white;
+    /* padding: 30px; */
+    flex-direction: column;
+    gap: 10px;
+}
+.stayconnected{
+    width: 100%;
+}
+.latest_post{
+    width: 100%;
+}
+.About_page{
+    width: 100%;
+}
+.stayconnected{
+    width: 100%;
+}
+} 
+ 
